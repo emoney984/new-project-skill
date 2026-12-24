@@ -14,5 +14,5 @@
 <systems, vendors, integrations>
 
 ## Earlier work
-<closed engagements, as background only; or none>
+<closed projects, as background only; or none>
 <!-- ai-managed-end -->

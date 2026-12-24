@@ -1,4 +1,4 @@
-# Engagement rules
+# Project rules
 > Rules for this client only. General rules are in the toolkit. Changed only in a roll-up.
 <!-- ai-managed-start -->
 ## Data and retention

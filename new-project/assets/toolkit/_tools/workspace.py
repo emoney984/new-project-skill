@@ -1,4 +1,4 @@
-"""Shared helpers: read .workspace.json and find this engagement's private folders."""
+"""Shared helpers: read .workspace.json and find this project's private folders."""
 import json
 from pathlib import Path
 

@@ -100,7 +100,7 @@ try:
     code, out = git("commit", "-m", "repo: first")
     check("blocks every commit when blocked-terms.txt is missing", code != 0 and "BLOCKED" in out, out)
     code, out = work("init")
-    check("init creates the engagement folder", code == 0 and (private / "CONTEXT.md").is_file(), out)
+    check("init creates the project folder", code == 0 and (private / "CONTEXT.md").is_file(), out)
     code, out = git("commit", "-m", "repo: first")
     check("blocks every commit when blocked-terms.txt is empty", code != 0 and "BLOCKED" in out, out)
     (private / "blocked-terms.txt").write_text(f"{CLIENT}\n{CODE}\n{PERSON}\n", encoding="utf-8")

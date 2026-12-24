@@ -1,7 +1,7 @@
 # Project brief
 > Scope, deliverables and team. Status is in `progress.md`. Changed only in a roll-up.
 <!-- ai-managed-start -->
-## Engagement
+## Project
 | Field | Value | Source |
 |---|---|---|
 | Contract | <signed / approved by email / not yet signed> | |

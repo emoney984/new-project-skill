@@ -1,8 +1,8 @@
 {
   "_help": "Copy to .workspace.json and fill in. Use forward slashes. Leave client_site_root empty if not used.",
   "user": "<your initials>",
-  "private_root": "<firm-only OneDrive folder or local folder for this engagement>",
-  "scratch_root": "<local folder outside OneDrive, for example C:/agent-scratch/eng-001>",
+  "private_root": "<firm-only OneDrive folder or local folder for this project>",
+  "scratch_root": "<local folder outside OneDrive, for example C:/agent-scratch/project-001>",
   "client_docs_root": "<synced client library folder>",
   "client_site_root": ""
 }

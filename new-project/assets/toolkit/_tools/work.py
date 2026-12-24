@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Create and track private work. Everything is written to private_root, never to the repo.
 
-    work.py init                                  copy the blank engagement folder (skips what exists)
+    work.py init                                  copy the blank project folder (skips what exists)
     work.py topic "Topic name" [--stages 01,03]   make the next numbered topic folder
     work.py task "Short title" [--topic NN] [--stage NN] [--continues TASK_ID]
     work.py list                                  tasks that are open or waiting for roll-up
@@ -37,7 +37,7 @@ def header(path):
 
 
 def init(private, _):
-    src = ws.ROOT / "_templates" / "engagement"
+    src = ws.ROOT / "_templates" / "project"
     for f in sorted(p for p in src.rglob("*") if p.is_file()):
         dest = private / f.relative_to(src)
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -212,7 +212,7 @@ def doctor(private, _):
         bad.append("Tracked files have problems. Run: python _tools/guard.py all")
     active = private / "Memory Bank" / "activeContext.md"
     if not active.is_file():
-        bad.append("The engagement folder is not set up. Run: python _tools/work.py init")
+        bad.append("The project folder is not set up. Run: python _tools/work.py init")
     elif len(active.read_text(encoding="utf-8-sig").splitlines()) > 80:
         bad.append("activeContext.md is over 80 lines. Trim it at the next roll-up.")
     bad += problems(private)

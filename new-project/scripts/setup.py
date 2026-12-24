@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Set up one engagement from the toolkit files bundled with this skill. Standard library only.
+"""Set up one project from the toolkit files bundled with this skill. Standard library only.
 
     setup.py check [--repo URL]     show saved defaults and what the repo holds (changes nothing)
-    setup.py create --repo URL --code eng-001 --user ab --github-user NAME --email NOREPLY
+    setup.py create --repo URL --code project-001 --user ab --github-user NAME --email NOREPLY
                     --private DIR --client-docs DIR [--client-site DIR] [--scratch DIR] [--parent DIR]
 
 create clones the repo, adds the toolkit files if the repo is new, and makes the private folders.
@@ -78,7 +78,7 @@ def create(a):
     parent = Path(a.parent or ("C:/repos" if os.name == "nt" else "~/repos")).expanduser().resolve()
     scratch_parent = Path("C:/agent-scratch" if os.name == "nt" else "~/agent-scratch").expanduser()
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", a.code):
-        sys.exit("STOP: use a neutral code with lower-case letters, numbers and hyphens, such as eng-001.")
+        sys.exit("STOP: use a neutral code with lower-case letters, numbers and hyphens, such as project-001.")
     if not a.email.endswith("@users.noreply.github.com"):
         sys.exit("STOP: --email must be a GitHub noreply address.")
     repo = parent / a.code

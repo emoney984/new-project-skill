@@ -16,4 +16,4 @@ Paths are relative to `private_root` unless they start with `_shared/`. `{topic}
 - `work/{topic}/04_review/output/<approved file>`, copied unchanged from the draft stage
 
 ## Check
-**Person.** The engagement lead approves the exact version. Record it in `check.md`. Sending it to the client is a separate request.
+**Person.** The project lead approves the exact version. Record it in `check.md`. Sending it to the client is a separate request.

@@ -1,5 +1,5 @@
 # Tech context
-> Tools and access for this engagement. No passwords, tokens or usernames. Changed only in a roll-up.
+> Tools and access for this project. No passwords, tokens or usernames. Changed only in a roll-up.
 <!-- ai-managed-start -->
 ## Tools
 <TBC>

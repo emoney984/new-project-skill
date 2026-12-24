@@ -9,7 +9,7 @@ Read only the section you need.
 ## Copy to SharePoint
 "Copy" and "move" both mean copy. The original stays in `private_root`.
 1. Confirm the file has passed its check. If it has not, tell the user and ask whether to share it as a draft.
-2. Use the drafts folder named in the engagement's `CONTEXT.md`. Use the deliverables folder only when the user says it is final.
+2. Use the drafts folder named in the project's `CONTEXT.md`. Use the deliverables folder only when the user says it is final.
 3. Run `python _tools/work.py share "<file>" "<folder>"`.
 4. Record the path of the copy in the task log.
 
@@ -36,8 +36,8 @@ done logs older than a week and topics with an output but no `check.md`. Fix not
 3. Show the file list, the full diff and the commit message. Ask the user to check that nothing identifies a client or person.
 4. After a clear yes, stage the files by name, commit and push. If anything changes after the yes, ask again.
 
-## Close out the engagement
-Only with the engagement lead's approval.
+## Close out the project
+Only with the project lead's approval.
 1. Roll up all finished logs, and list any that are still open.
 2. Follow the retention terms recorded in `Memory Bank/systemPatterns.md`.
 3. List exactly what would be deleted and wait for a yes. OneDrive keeps deleted files in its recycle bin, so mention that too.

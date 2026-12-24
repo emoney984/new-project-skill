@@ -44,7 +44,7 @@ and copy it again.
 ## Use
 ```text
 /new-project
-/new-project eng-001
+/new-project project-001
 ```
 
 - **First run:** it also sets up your toolkit repo, and can create a private one for you.

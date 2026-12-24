@@ -11,11 +11,11 @@ and task logs, so people on one team can use different tools.
 
 All the rules are in `AGENTS.md`.
 
-## Setup (once per person, per engagement)
+## Setup (once per person, per project)
 You need Git, Python 3.9 or later, and your AI agent. On Windows, type `python`; on macOS, type `python3`.
 
-1. **Clone the repo to a local folder outside OneDrive.** Use one clone per engagement and a neutral folder name:
-   `git clone <toolkit repo URL> eng-001`
+1. **Clone the repo to a local folder outside OneDrive.** Use one clone per project and a neutral folder name:
+   `git clone <toolkit repo URL> project-001`
 2. **Turn on the guard and hide your email address** (find your noreply address in GitHub under Settings > Emails):
    ```bash
    git config core.hooksPath .githooks
@@ -24,7 +24,7 @@ You need Git, Python 3.9 or later, and your AI agent. On Windows, type `python`;
    ```
 3. **Install the libraries:** `python -m pip install --user -r requirements.txt`
 4. **Copy `.workspace.example.json` to `.workspace.json`** and fill in your paths. Use forward slashes, even on Windows.
-5. **First person on the engagement only:** run `python _tools/work.py init`, then fill in `blocked-terms.txt` in the
+5. **First person on the project only:** run `python _tools/work.py init`, then fill in `blocked-terms.txt` in the
    private folder.
 6. **Cut the approval prompts:** run `python _tools/work.py agents`, then follow the table below.
 7. **Check it:** `python _tools/work.py doctor` should say OK.
@@ -75,4 +75,4 @@ local paths, client links, email addresses, keys and money amounts.
 | `STOP` or `FIX` message | Follow the message, then run `doctor` again |
 | `BLOCKED` message | Move the private content out of the repo. Never bypass the guard. |
 | "May be a OneDrive conflict copy" | Compare the two logs, keep everything needed in the original, then delete the copy |
-| Something private reached GitHub | Tell the engagement lead now. Deleting the file does not remove it from the history. |
+| Something private reached GitHub | Tell the project lead now. Deleting the file does not remove it from the history. |

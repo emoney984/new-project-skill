@@ -18,7 +18,7 @@ MAX_BYTES = 200 * 1024
 ROOT_FILES = {"README.md", "AGENTS.md", "LICENSE", "requirements.txt", "CLAUDE.md", "GEMINI.md",
               ".gitignore", ".gitattributes", ".gitmodules", ".workspace.example.json"}
 OTHER_FILES = {".vscode/settings.json", ".githooks/run.sh", ".githooks/pre-commit", ".githooks/commit-msg",
-               ".githooks/pre-push", "_templates/engagement/blocked-terms.txt"}
+               ".githooks/pre-push", "_templates/project/blocked-terms.txt"}
 FOLDERS = {"stages": {".md"}, "_shared": {".md"}, "_templates": {".md", ".html", ".css"},
            "_tools": {".py", ".sh", ".ps1", ".md"}}
 PATTERNS = [

@@ -1,7 +1,7 @@
-# Engagement map
+# Project map
 > Private. Points to where things are. Facts live in the files it names.
 
-**Engagement:** <full name> · **Short name for files:** <short name> · **Client:** <client>
+**Project:** <full name> · **Short name for files:** <short name> · **Client:** <client>
 
 ## Modules in use
 <none, or any of: client-site, client-system, outside-tools, transcripts>

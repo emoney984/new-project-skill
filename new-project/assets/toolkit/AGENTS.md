@@ -57,7 +57,7 @@ Load only the row you need.
 | Start a topic, share a file, roll up logs, check health, change the toolkit, close out | That section of `_shared/procedures.md` |
 | Name, version, build or check a file | `_shared/conventions.md` |
 | Write client-facing text | `_shared/style.md`, then `Memory Bank/systemPatterns.md` in `private_root` |
-| Use a module listed in the engagement's `CONTEXT.md` | `_shared/modules/<module>.md` |
+| Use a module listed in the project's `CONTEXT.md` | `_shared/modules/<module>.md` |
 
 Stages: `01_intake` → `02_analysis` → `03_draft` → `04_review`. Each reads the previous stage's `output/`. Skip any a topic does not need.
 

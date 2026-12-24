@@ -1,14 +1,14 @@
 ---
 name: new-project
-description: Set up a workspace for a new consulting project (engagement), with a generic GitHub toolkit repo and a private folder for client work. Use when the user asks to set up a new project, engagement, client workspace or toolkit repo.
-argument-hint: "[engagement code] [client library folder]"
+description: Set up a workspace for a new consulting project, with a generic GitHub toolkit repo and a private folder for client work. Use when the user asks to set up a new project, client workspace or toolkit repo.
+argument-hint: "[project code] [client library folder]"
 disable-model-invocation: true
 allowed-tools: Bash(python "${CLAUDE_SKILL_DIR}/scripts/setup.py" *)
 ---
 
 # New project
 
-Set up a workspace for a consulting engagement. The toolkit files are bundled in `assets/toolkit/`, and
+Set up a workspace for a consulting project. The toolkit files are bundled in `assets/toolkit/`, and
 `scripts/setup.py` copies them. Never retype or rewrite them.
 
 The user may have given details here: $ARGUMENTS
@@ -26,7 +26,7 @@ Skill folder: `${CLAUDE_SKILL_DIR}`. On macOS, use `python3` wherever a command 
 - Never create, change, move or delete anything in a client location.
 - Do not open pricing, budget, invoice or KYC files, or recordings. Never record fees or rates.
 - Do not change global Git settings, use `--no-verify`, force-push or rewrite history.
-- Keep client details out of your own memory files. They belong in the engagement's Memory Bank.
+- Keep client details out of your own memory files. They belong in the project's Memory Bank.
 - Mark guesses *(inferred)* and unknowns `TBC`.
 
 ## 1. Look (change nothing)
@@ -41,7 +41,7 @@ Skill folder: `${CLAUDE_SKILL_DIR}`. On macOS, use `python3` wherever a command 
 Send **one message** with your best guess beside each item, so the user can reply "yes" or correct a few lines.
 
 **Needed:**
-- engagement code: neutral, such as `eng-001`. Suggest the next unused number in the repos folder
+- project code: neutral, such as `project-001`. Suggest the next unused number in the repos folder
 - client library folder, and the client's own synced site if there is one
 - private folder. Ask the user to confirm that no client or outside guest can open it
 - first run only: toolkit repo, initials, GitHub username and noreply address
@@ -105,7 +105,7 @@ This is the only task that may edit the Memory Bank directly.
 - `python _tools/work.py doctor` says OK.
 - `git status --short` shows nothing, and `main` matches `origin/main`.
 - You changed nothing in a client location.
-- **Cold start:** using only the files, starting at `AGENTS.md`, can you say what this engagement is, what is in progress, where a new
+- **Cold start:** using only the files, starting at `AGENTS.md`, can you say what this project is, what is in progress, where a new
   draft goes and what must pass first? If not, fix the files.
 
 ## 8. Older setup (only if step 1 found one, and the user says yes)
