@@ -1,0 +1,24 @@
+# Ignore everything, then allow only the toolkit's own files.
+/*
+!/README.md
+!/AGENTS.md
+!/LICENSE
+!/requirements.txt
+!/CLAUDE.md
+!/GEMINI.md
+!/.gitignore
+!/.gitattributes
+!/.gitmodules
+!/.workspace.example.json
+!/.githooks/
+!/.vscode/
+/.vscode/*
+!/.vscode/settings.json
+!/_shared/
+!/_templates/
+!/_tools/
+!/stages/
+!/Tools/
+__pycache__/
+*.pyc
+.DS_Store

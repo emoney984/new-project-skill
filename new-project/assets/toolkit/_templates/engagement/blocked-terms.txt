@@ -1,0 +1,4 @@
+# One term per line, at least 3 characters. The guard ignores upper/lower case, spaces, hyphens and underscores.
+# Add: the client's full, short and legal names; acronyms; project and system code names; email and web domains;
+# the names of client people and of our team; and names of partners or vendors that would identify the work.
+# This file stays in private_root. Never copy it into the repo.

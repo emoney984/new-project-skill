@@ -1,0 +1,3 @@
+#!/bin/sh
+set -- pre-push
+. "$(git rev-parse --show-toplevel)/.githooks/run.sh"
